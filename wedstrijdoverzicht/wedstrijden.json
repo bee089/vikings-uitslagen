@@ -1,7 +1,7 @@
 {
-  "start": "2026-11-15",
-  "end": "2026-11-21",
-  "updatedAt": "2026-11-15T13:11:10.655Z",
+  "start": "2026-11-22",
+  "end": "2026-11-28",
+  "updatedAt": "2026-11-22T13:47:48.481Z",
   "matches": [
     {
       "competition": {
@@ -13,30 +13,30 @@
         "id": 5904,
         "name": "Mannen U16 Regionaal 1e Helft Competitie - 5e divisie"
       },
-      "date": "2026-11-20T00:00:00Z",
-      "startTime": "18:45:00",
+      "date": "2026-11-27T00:00:00Z",
+      "startTime": "19:15:00",
       "status": "Planned",
-      "fieldName": "Veld 1",
+      "fieldName": "Veld 4",
       "accommodation": {
-        "id": "ac0d916d-6915-4e14-bb03-9803c3f6747b",
-        "name": "Reggehal"
+        "id": "3c72a911-0e7d-44e2-9fef-b852ae45bd5c",
+        "name": "Diekmanhal"
       },
-      "accommodationName": "Reggehal",
-      "homeTeamId": 48039,
+      "accommodationName": "Diekmanhal",
+      "homeTeamId": 47247,
       "awayTeamId": 47254,
-      "homeTeamGuid": "fc34e87d-c1b0-4759-8e4c-b88f0a16ad44",
+      "homeTeamGuid": "56467507-359a-49ae-9571-cbd71e4e13f7",
       "awayTeamGuid": "cf1773b1-30f6-4bd9-8f23-5af164f1bbbd",
       "homeScore": null,
       "awayScore": null,
-      "homeTeamName": "M16-2",
+      "homeTeamName": "M16-1",
       "awayTeamName": "M16-1",
       "homeTeamLockerRoom": null,
       "awayTeamLockerRoom": null,
-      "homeLogoUrl": "https://images.foys.io/foys/d5221a3b-5d55-471e-b507-a5a2681a29eb/e7e48cf7-bc6b-483e-bf8e-3b7bfbac96c6.jpg?w=200",
+      "homeLogoUrl": "https://images.foys.io/foys/7e38e336-ec15-4b7e-a5df-f4c0f10d2468/54a5e15a-2d5f-41b5-b863-4de4390b073d.png?w=200",
       "awayLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
       "homeOrganisation": {
-        "id": "d5221a3b-5d55-471e-b507-a5a2681a29eb",
-        "name": "Risne Stars"
+        "id": "7e38e336-ec15-4b7e-a5df-f4c0f10d2468",
+        "name": "Amical"
       },
       "homeTeamSponsorClubName": null,
       "awayOrganisation": {
@@ -45,15 +45,15 @@
       },
       "awayTeamSponsorClubName": null,
       "address": {
-        "address1": "Nieuwlandsweg",
+        "address1": "J.J. van Deinselaan",
         "address2": null,
-        "houseNumber": "1",
+        "houseNumber": "22",
         "houseNumberExtension": null,
-        "zipCode": "7461VP",
+        "zipCode": "7541BR",
         "country": "nl",
-        "latitude": 52.3022715974274,
-        "longitude": 6.52624025916434,
-        "city": "RIJSSEN",
+        "latitude": 52.206609561419,
+        "longitude": 6.89986611211506,
+        "city": "ENSCHEDE",
         "locationName": "Sporthaladres"
       },
       "isConfirmed": false,
@@ -62,7 +62,68 @@
       "myAvailabilityStatus": null,
       "isTeamMember": false,
       "isMatchOfficial": false,
-      "id": 500533
+      "id": 500538
+    },
+    {
+      "competition": {
+        "position": 18,
+        "disciplineId": 47,
+        "matchCategoryIds": [
+          231
+        ],
+        "id": 5864,
+        "name": "Mannen Senioren Regionaal - 4e divisie"
+      },
+      "date": "2026-11-27T00:00:00Z",
+      "startTime": "21:00:00",
+      "status": "Planned",
+      "fieldName": "Veld 1",
+      "accommodation": {
+        "id": "47363748-fe77-48b5-b5c2-9f1f6d3a2585",
+        "name": "Gerenlanden"
+      },
+      "accommodationName": "Gerenlanden",
+      "homeTeamId": 50464,
+      "awayTeamId": 48293,
+      "homeTeamGuid": "9737bce9-451a-406b-be8f-342915fc889f",
+      "awayTeamGuid": "6f60dd7a-ac58-4cfe-b44c-07fbcb789b70",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeamName": "MSE-2",
+      "awayTeamName": "MSE-1",
+      "homeTeamLockerRoom": null,
+      "awayTeamLockerRoom": null,
+      "homeLogoUrl": "https://images.foys.io/foys/0b49bb5f-2b60-45cf-8b27-50fb857a5c93/c9bf5d41-a118-421f-90ce-0febfc69034c.jpg?w=200",
+      "awayLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
+      "homeOrganisation": {
+        "id": "0b49bb5f-2b60-45cf-8b27-50fb857a5c93",
+        "name": "Be Quick '28"
+      },
+      "homeTeamSponsorClubName": null,
+      "awayOrganisation": {
+        "id": "b096fce6-238c-4f01-8cb9-1ef2fe6e47a0",
+        "name": "BV Vikings"
+      },
+      "awayTeamSponsorClubName": null,
+      "address": {
+        "address1": "Munterkamp",
+        "address2": null,
+        "houseNumber": "75",
+        "houseNumberExtension": null,
+        "zipCode": "8014DM",
+        "country": "nl",
+        "latitude": 52.4883415562773,
+        "longitude": 6.11769774112371,
+        "city": "ZWOLLE",
+        "locationName": "Sporthaladres"
+      },
+      "isConfirmed": false,
+      "isOpenForDMF": true,
+      "isFriendly": false,
+      "myAvailabilityStatus": null,
+      "isTeamMember": false,
+      "isMatchOfficial": false,
+      "id": 508821
     },
     {
       "competition": {
@@ -75,47 +136,47 @@
         "id": 5903,
         "name": "Gemengd U14 Regionaal 1e Helft Competitie - 5e divisie"
       },
-      "date": "2026-11-21T00:00:00Z",
-      "startTime": "15:00:00",
+      "date": "2026-11-28T00:00:00Z",
+      "startTime": "13:00:00",
       "status": "Planned",
-      "fieldName": "Veld 1",
+      "fieldName": "ABC-1",
       "accommodation": {
-        "id": "eb5b1733-d5ad-4716-afc3-5e037ea82d87",
-        "name": "De Kamp"
+        "id": "2f0559e3-7507-4d0e-8699-5cf7db6181ba",
+        "name": "Topsporthal Landstede"
       },
-      "accommodationName": "De Kamp",
-      "homeTeamId": 48883,
-      "awayTeamId": 48394,
-      "homeTeamGuid": "ca4038a4-e292-4836-aa05-45c6de763bf4",
-      "awayTeamGuid": "ce4b846f-8f77-4c49-846d-708d71270aba",
+      "accommodationName": "Topsporthal Landstede",
+      "homeTeamId": 50920,
+      "awayTeamId": 48883,
+      "homeTeamGuid": "ec4b3cc6-a324-4868-b546-2da51081ffaa",
+      "awayTeamGuid": "ca4038a4-e292-4836-aa05-45c6de763bf4",
       "homeScore": null,
       "awayScore": null,
-      "homeTeamName": "X14-1",
+      "homeTeamName": "X14-5",
       "awayTeamName": "X14-1",
       "homeTeamLockerRoom": null,
       "awayTeamLockerRoom": null,
-      "homeLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
-      "awayLogoUrl": "https://images.foys.io/foys/a17d78fa-db99-4343-9213-3e92e6b007ee/843FE771D9E7469027EF95E4A16EF79C.png?w=200",
+      "homeLogoUrl": "https://images.foys.io/foys/4c663807-9471-4d13-b0b8-32b9977027c5/d476d40d-2417-446f-9b30-ee7e78914778.jpg?w=200",
+      "awayLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
       "homeOrganisation": {
-        "id": "b096fce6-238c-4f01-8cb9-1ef2fe6e47a0",
-        "name": "BV Vikings"
+        "id": "4c663807-9471-4d13-b0b8-32b9977027c5",
+        "name": "LB-ZAC"
       },
       "homeTeamSponsorClubName": null,
       "awayOrganisation": {
-        "id": "a17d78fa-db99-4343-9213-3e92e6b007ee",
-        "name": "Basketball All Stars Epe"
+        "id": "b096fce6-238c-4f01-8cb9-1ef2fe6e47a0",
+        "name": "BV Vikings"
       },
       "awayTeamSponsorClubName": null,
       "address": {
-        "address1": "Dr Albert Schweitzerlaan",
+        "address1": "Hogeland",
         "address2": null,
-        "houseNumber": "1",
+        "houseNumber": "10",
         "houseNumberExtension": null,
-        "zipCode": "7772EC",
+        "zipCode": "8024AZ",
         "country": "nl",
-        "latitude": 52.5845994947042,
-        "longitude": 6.64067679622082,
-        "city": "HARDENBERG",
+        "latitude": 52.522024633865,
+        "longitude": 6.12277056668677,
+        "city": "ZWOLLE",
         "locationName": "Sporthaladres"
       },
       "isConfirmed": false,
@@ -124,7 +185,7 @@
       "myAvailabilityStatus": null,
       "isTeamMember": false,
       "isMatchOfficial": false,
-      "id": 497187
+      "id": 497194
     },
     {
       "competition": {
@@ -136,8 +197,8 @@
         "id": 5890,
         "name": "Vrouwen U18 Regionaal 1e Helft Competitie - 3e divisie"
       },
-      "date": "2026-11-21T00:00:00Z",
-      "startTime": "17:00:00",
+      "date": "2026-11-28T00:00:00Z",
+      "startTime": "15:00:00",
       "status": "Planned",
       "fieldName": "Veld 1",
       "accommodation": {
@@ -146,25 +207,25 @@
       },
       "accommodationName": "De Kamp",
       "homeTeamId": 50907,
-      "awayTeamId": 52471,
+      "awayTeamId": 50389,
       "homeTeamGuid": "587c95d7-0409-47bd-84c0-e19746673af7",
-      "awayTeamGuid": "2b350458-723e-4434-9cb5-49834c990efc",
+      "awayTeamGuid": "4f491a0e-1356-4c0e-839c-b05dd963d58b",
       "homeScore": null,
       "awayScore": null,
       "homeTeamName": "V18-1",
-      "awayTeamName": "V18-1",
+      "awayTeamName": "V18-2",
       "homeTeamLockerRoom": null,
       "awayTeamLockerRoom": null,
       "homeLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
-      "awayLogoUrl": "https://images.foys.io/foys/cadbfda6-ddd7-4770-99b9-6ada4a435c58/e46c8bf4-c29f-449a-b0ab-3697fcfd84d3.jpg?w=200",
+      "awayLogoUrl": "https://images.foys.io/foys/cd9a0b4d-47de-4171-9539-51b4257135aa/8AAE171C3CA45B56E9E9FA293CE538D8.gif?w=200",
       "homeOrganisation": {
         "id": "b096fce6-238c-4f01-8cb9-1ef2fe6e47a0",
         "name": "BV Vikings"
       },
       "homeTeamSponsorClubName": null,
       "awayOrganisation": {
-        "id": "cadbfda6-ddd7-4770-99b9-6ada4a435c58",
-        "name": "Assist"
+        "id": "cd9a0b4d-47de-4171-9539-51b4257135aa",
+        "name": "The Jugglers"
       },
       "awayTeamSponsorClubName": null,
       "address": {
@@ -185,68 +246,7 @@
       "myAvailabilityStatus": null,
       "isTeamMember": false,
       "isMatchOfficial": false,
-      "id": 513711
-    },
-    {
-      "competition": {
-        "position": 18,
-        "disciplineId": 47,
-        "matchCategoryIds": [
-          231
-        ],
-        "id": 5864,
-        "name": "Mannen Senioren Regionaal - 4e divisie"
-      },
-      "date": "2026-11-21T00:00:00Z",
-      "startTime": "19:00:00",
-      "status": "Planned",
-      "fieldName": "Veld 1",
-      "accommodation": {
-        "id": "ac0d916d-6915-4e14-bb03-9803c3f6747b",
-        "name": "Reggehal"
-      },
-      "accommodationName": "Reggehal",
-      "homeTeamId": 47858,
-      "awayTeamId": 48293,
-      "homeTeamGuid": "fb1cda16-9661-43ef-8d57-6115003a2190",
-      "awayTeamGuid": "6f60dd7a-ac58-4cfe-b44c-07fbcb789b70",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeamName": "MSE-1",
-      "awayTeamName": "MSE-1",
-      "homeTeamLockerRoom": null,
-      "awayTeamLockerRoom": null,
-      "homeLogoUrl": "https://images.foys.io/foys/d5221a3b-5d55-471e-b507-a5a2681a29eb/e7e48cf7-bc6b-483e-bf8e-3b7bfbac96c6.jpg?w=200",
-      "awayLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
-      "homeOrganisation": {
-        "id": "d5221a3b-5d55-471e-b507-a5a2681a29eb",
-        "name": "Risne Stars"
-      },
-      "homeTeamSponsorClubName": null,
-      "awayOrganisation": {
-        "id": "b096fce6-238c-4f01-8cb9-1ef2fe6e47a0",
-        "name": "BV Vikings"
-      },
-      "awayTeamSponsorClubName": null,
-      "address": {
-        "address1": "Nieuwlandsweg",
-        "address2": null,
-        "houseNumber": "1",
-        "houseNumberExtension": null,
-        "zipCode": "7461VP",
-        "country": "nl",
-        "latitude": 52.3022715974274,
-        "longitude": 6.52624025916434,
-        "city": "RIJSSEN",
-        "locationName": "Sporthaladres"
-      },
-      "isConfirmed": false,
-      "isOpenForDMF": true,
-      "isFriendly": false,
-      "myAvailabilityStatus": null,
-      "isTeamMember": false,
-      "isMatchOfficial": false,
-      "id": 508815
+      "id": 513714
     },
     {
       "competition": {
@@ -258,47 +258,47 @@
         "id": 5866,
         "name": "Mannen Senioren Regionaal - 5e divisie"
       },
-      "date": "2026-11-21T00:00:00Z",
-      "startTime": "19:00:00",
+      "date": "2026-11-28T00:00:00Z",
+      "startTime": "18:00:00",
       "status": "Planned",
       "fieldName": "Veld 1",
       "accommodation": {
-        "id": "eb5b1733-d5ad-4716-afc3-5e037ea82d87",
-        "name": "De Kamp"
+        "id": "83e60504-f075-47b5-973a-ee8f7b77bd9f",
+        "name": "De Els"
       },
-      "accommodationName": "De Kamp",
-      "homeTeamId": 50156,
-      "awayTeamId": 50979,
-      "homeTeamGuid": "a2962dfe-cec9-4c6a-b4ba-1e22fdff09bf",
-      "awayTeamGuid": "ab9f1b44-3c20-4895-a5b1-16c0729d25ab",
+      "accommodationName": "De Els",
+      "homeTeamId": 48927,
+      "awayTeamId": 50156,
+      "homeTeamGuid": "2a9ef0cb-ace0-4019-b4d0-8f31b2f69372",
+      "awayTeamGuid": "a2962dfe-cec9-4c6a-b4ba-1e22fdff09bf",
       "homeScore": null,
       "awayScore": null,
-      "homeTeamName": "MSE-2",
-      "awayTeamName": "MSE-2",
+      "homeTeamName": "MSE-1",
+      "awayTeamName": "MSE-2*",
       "homeTeamLockerRoom": null,
       "awayTeamLockerRoom": null,
-      "homeLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
-      "awayLogoUrl": "https://images.foys.io/foys/b9fb4d68-17d2-41a7-8c3b-d3adb5512c17/8509E0DEC46CE3AD776BBB90FE0878A2.png?w=200",
+      "homeLogoUrl": "https://images.foys.io/foys/ade6e8d4-bd25-44f2-af05-8f398288bd50/c4aeaab7-ac46-4cc4-a2b3-5a8e1e95e260.jpg?w=200",
+      "awayLogoUrl": "https://images.foys.io/foys/b096fce6-238c-4f01-8cb9-1ef2fe6e47a0/750058899184FEBDCC29F66D13DC8AF1.png?w=200",
       "homeOrganisation": {
-        "id": "b096fce6-238c-4f01-8cb9-1ef2fe6e47a0",
-        "name": "BV Vikings"
+        "id": "ade6e8d4-bd25-44f2-af05-8f398288bd50",
+        "name": "TONEGO '65"
       },
       "homeTeamSponsorClubName": null,
       "awayOrganisation": {
-        "id": "b9fb4d68-17d2-41a7-8c3b-d3adb5512c17",
-        "name": "Peatminers"
+        "id": "b096fce6-238c-4f01-8cb9-1ef2fe6e47a0",
+        "name": "BV Vikings"
       },
       "awayTeamSponsorClubName": null,
       "address": {
-        "address1": "Dr Albert Schweitzerlaan",
+        "address1": "Trompstraat",
         "address2": null,
-        "houseNumber": "1",
+        "houseNumber": "20",
         "houseNumberExtension": null,
-        "zipCode": "7772EC",
+        "zipCode": "7482VX",
         "country": "nl",
-        "latitude": 52.5845994947042,
-        "longitude": 6.64067679622082,
-        "city": "HARDENBERG",
+        "latitude": 52.1625676741304,
+        "longitude": 6.74392562258124,
+        "city": "HAAKSBERGEN",
         "locationName": "Sporthaladres"
       },
       "isConfirmed": false,
@@ -307,7 +307,7 @@
       "myAvailabilityStatus": null,
       "isTeamMember": false,
       "isMatchOfficial": false,
-      "id": 509650
+      "id": 509657
     }
   ]
 }
